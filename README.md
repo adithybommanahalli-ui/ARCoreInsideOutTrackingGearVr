@@ -377,3 +377,15 @@ This project doesn't store any of your data but please refer to the privacy poli
 [Oculus Privacy Policy](https://support.oculus.com/947039345464468/)
 
 An excellent vice article about the challenges we face in VR/AR privacy can be found [here](https://www.vice.com/en_us/article/bj9ygv/the-eyes-are-the-prize-eye-tracking-technology-is-advertisings-holy-grail) and I can highly recommend this read if the topic is new to you. If this topic is close to your heart you might be interested in the [openarcloud.org](https://www.openarcloud.org) oragnisation as well.
+
+---
+
+## About this fork
+
+This repository is a fork of [ChristophGeske/ARCoreInsideOutTrackingGearVr](https://github.com/ChristophGeske/ARCoreInsideOutTrackingGearVr).
+
+The [Boxy Room project](BoxyRoomChardboard/) is a starting point for the Cardboard demo. Compare it with [Viking Village](VikingVillage/) or explore the [experimental native ARCore project](NativeARCoreTracking%28Experimental%29/) to investigate the tracking implementation.
+
+## Author of the fork notes
+
+Aditya Basavaraj
